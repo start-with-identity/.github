@@ -1,0 +1,27 @@
+name: Report a problem
+description: Something is wrong, broken, or out of date.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For security problems, do not use this form; follow the [security policy](https://github.com/start-with-identity/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What you saw, and where (file, line, tool name, or URL).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: The correct behavior or fact. Link a source if it is a factual correction.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: For software problems, the steps, client, and version you used.

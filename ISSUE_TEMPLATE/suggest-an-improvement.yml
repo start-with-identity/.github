@@ -1,0 +1,27 @@
+name: Suggest an improvement
+description: Propose new content, a new feature, or a change to how something works.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: Describe the change and who it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: The problem it solves, with links to sources or examples where they help.
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: Do you work for a vendor this suggestion mentions, or for a competitor?
+      options:
+        - "No affiliation"
+        - "Yes, I am affiliated (explain above)"
+        - "Not applicable"
+    validations:
+      required: true
